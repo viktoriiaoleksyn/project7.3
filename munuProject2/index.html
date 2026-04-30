@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Меню Японського Ресторану</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif; /* Загальний шрифт */
+            background-color: #1a1a1a; /* Темний фон */
+            color: #f1f1f1; /* Світлий текст */
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Контейнер для всього меню */
+        .menu-container {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: #000; /* Чорний фон для тексту */
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        /* Блок тексту */
+        .menu-text-section {
+            padding: 40px 30px;
+        }
+
+        /* Заголовок "МЕНЮ" - шрифт serif */
+        .menu-title {
+            font-family: 'Georgia', serif;
+            font-size: 52px;
+            font-weight: normal;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        /* Назва ресторану */
+        .restaurant-name {
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin: 10px 0 40px;
+            color: #bbb;
+        }
+
+        /* Блок колонок (Flexbox) */
+        .menu-columns {
+            display: flex;
+            justify-content: center;
+            gap: 50px; /* Відступ між колонками */
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .menu-column {
+            width: 45%; /* Ширина колонки */
+        }
+
+        /* Підзаголовки (Основні страви, Закуски) */
+        h2.category-title {
+            font-size: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #ddd;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Список страв */
+        .item-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            font-size: 16px;
+        }
+
+        /* Лінія з крапок */
+        .dotted-line {
+            flex-grow: 1;
+            border-bottom: 1px dotted #555;
+            margin: 0 10px;
+            position: relative;
+            top: 4px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* Блок зображення */
+        .menu-image-section {
+            width: 100%;
+            display: block;
+        }
+
+        /* Ваше зображення */
+        .japanese-img {
+            width: 100%;
+            height: auto; /* Зберігає пропорції */
+            display: block; /* Запобігає білій лінії знизу */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        
+        <div class="menu-text-section">
+            <h1 class="menu-title">МЕНЮ</h1>
+            <p class="restaurant-name">Японський Ресторан "Сакура"</p>
+
+            <div class="menu-columns">
+                
+                <div class="menu-column">
+                    <h2 class="category-title">Основні Страви</h2>
+                    <ul class="item-list">
+                        <li class="item">
+                            <span>Тонкоцу Рамен</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">220 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Сейру Рамен (Креветки)</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">280 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Окономіякі</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">250 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Гюдон (Яловичина)</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">240 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Курка Кацудон</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">210 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Удон зі свининою</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">230 грн</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-column">
+                    <h2 class="category-title">Закуски</h2>
+                    <ul class="item-list">
+                        <li class="item">
+                            <span>Міні Кімбап</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">110 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Набір Гьодза</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">140 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Салат з Вакаме</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">90 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Сендвіч Кацу</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">120 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Такоякі</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">130 грн</span>
+                        </li>
+                        <li class="item">
+                            <span>Едамаме</span>
+                            <span class="dotted-line"></span>
+                            <span class="price">80 грн</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="menu-image-section">
+            <img class="japanese-img" src="japanese_food.png" alt="Японська їжа">
+        </div>
+
+    </div>
+
+</body>
+</html>
